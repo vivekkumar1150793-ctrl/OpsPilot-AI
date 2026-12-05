@@ -1,0 +1,17 @@
+.git
+.gitignore
+.venv
+venv
+.env
+.env.*
+__pycache__
+**/__pycache__
+*.pyc
+.pytest_cache
+.vscode
+.idea
+data/
+logs/
+*.db
+*_backup.py
+.streamlit/secrets.toml
