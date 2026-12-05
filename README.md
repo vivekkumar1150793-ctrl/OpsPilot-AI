@@ -12,6 +12,74 @@ Generation (RAG), operational diagnostics and deterministic
 automation can accelerate production incident investigations
 while maintaining human oversight.
 
+
+## Application Showcase
+
+OpsPilot AI provides an integrated operations command centre
+for synthetic electronic trading incident investigation,
+knowledge retrieval and controlled recovery.
+
+### 1. Operations Command Centre
+
+Real-time visualisation of the simulated trading dataset,
+order distributions, failure metrics and incident activity.
+
+![Operations Overview](screenshots/01_operations_overview.png)
+
+### 2. Incident Management
+
+Automated identification and classification of five
+synthetic production incident scenarios.
+
+![Incident Management](screenshots/02_incident_management.png)
+
+### 3. Trading Analytics
+
+FIX session connectivity, order processing latency
+and client-specific trading diagnostics.
+
+![Trading Analytics](screenshots/03_trading_analytics.png)
+
+### 4. Autonomous AI Investigation
+
+Agentic AI-driven diagnostics with evidence-based RCA,
+business impact analysis and recovery recommendations.
+
+![AI Investigation](screenshots/04_ai_investigation.png)
+
+### 5. RAG Knowledge Retrieval
+
+Semantic retrieval of operational runbooks and
+historical incidents to support investigation and recovery.
+
+![RAG Knowledge Retrieval](screenshots/05_rag_knowledge.png)
+
+### 6. Human-Approved Controlled Recovery
+
+Deterministic recovery simulation with explicit human
+approval, before-and-after state comparison and validation.
+
+![Controlled Recovery](screenshots/06_controlled_recovery.png)
+
+### 7. Persistent Investigation History
+
+Historical investigation reports, execution timestamps
+and human approval records.
+
+![Investigation History](screenshots/07_investigation_history.png)
+
+### 8. Operational Audit Trail
+
+Timestamped diagnostic evidence, human review decisions
+and simulated recovery execution records.
+
+![Audit Trail](screenshots/08_audit_trail.png)
+
+All screenshots represent the synthetic demonstration
+environment. No live production changes are executed.
+
+---
+
 ## Business Problem
 
 Production support engineers in electronic trading
