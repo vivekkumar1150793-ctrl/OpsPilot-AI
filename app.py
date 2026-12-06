@@ -9,6 +9,7 @@ import streamlit as st
 from recovery_ui import show_recovery_panel
 from database import get_connection
 from detector import detect_incidents
+from cost_tracker import estimate_llm_cost
 
 from agents.investigation_agent import (
     investigate_incident
@@ -221,6 +222,46 @@ def show_investigation(investigation_id):
             )
         )
     )
+    cost = estimate_llm_cost(
+        model=result["model"],
+        input_tokens=result["input_tokens"],
+        output_tokens=result["output_tokens"]
+    )
+
+    if cost is not None:
+
+        cost_cols = st.columns(3)
+
+        cost_cols[0].metric(
+            "Input Tokens",
+            f'{result["input_tokens"]:,}'
+        )
+
+        cost_cols[1].metric(
+            "Output Tokens",
+            f'{result["output_tokens"]:,}'
+        )
+
+        cost_cols[2].metric(
+            "Estimated LLM Cost",
+            f'${cost["total_cost_usd"]:.5f}'
+        )
+
+        st.caption(
+            "Estimated USD cost at configured standard "
+            "model rates. Excludes embeddings, caching "
+            "discounts and other API charges."
+        )
+
+    else:
+
+        st.info(
+            "Cost estimate unavailable for this model."
+        )
+
+
+
+
 
     started = pd.Timestamp(
         record["started_at"]
