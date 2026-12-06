@@ -78,6 +78,13 @@ and simulated recovery execution records.
 All screenshots represent the synthetic demonstration
 environment. No live production changes are executed.
 
+### 9. LLM Cost Observability
+
+Token-level cost estimation for each AI investigation,
+supporting operational cost transparency and AI
+workload budgeting.
+
+![LLM Cost Observability](screenshots/09_llm_cost_observability.png)
 ---
 
 ## Business Problem
@@ -120,6 +127,7 @@ intelligent incident investigation workflow.
 - Controlled recovery simulation
 - Post-recovery simulation validation
 - Persistent diagnostic and recovery audit records
+- API cost observability
 
 ## Architecture
 
@@ -414,7 +422,6 @@ prototype, not a production trading system.
 
 - Automated AI response evaluation
 - Structured RCA output validation
-- API cost observability
 - Enterprise observability integrations
 - Role-based access control
 - Authenticated approval workflows
